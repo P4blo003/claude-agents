@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: g4-lists-claims-with-labels
-context:
-  scaffold_script: fixture.sh
