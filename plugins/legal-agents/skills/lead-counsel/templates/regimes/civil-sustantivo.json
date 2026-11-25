@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "civil-sustantivo",
+  "title": "Plazo civil sustantivo (rellenar: prescripción, caducidad o plazo contractual)",
+  "nature": "civil_sustantivo",
+  "provisions_to_verify": [
+    "Código Civil, art. 5 — cómputo civil de plazos",
+    "La norma que fija este plazo (p. ej. el plazo de prescripción de la acción)",
+    "Causas de interrupción o suspensión de esa norma (se modelan como events en la solicitud)",
+    "Derecho civil foral o especial si la vecindad civil lo exige",
+    "Si se ha comprobado que la LO 1/2025 (medios adecuados de solución de controversias) afecta a este plazo"
+  ],
+  "params": {
+    "unit": {"value": null, "src": "A-???", "quote": ""},
+    "amount": {"value": null, "src": "A-???", "quote": ""},
+    "start": {"value": null, "src": "A-???", "quote": ""},
+    "month_anchor": {"value": null, "src": "A-???", "quote": ""},
+    "missing_day": {"value": null, "src": "A-???", "quote": ""},
+    "end_if_non_business": {"value": null, "src": "A-???", "quote": ""}
+  },
+  "variants": []
+}

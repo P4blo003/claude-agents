@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "social",
+  "title": "Plazo de la jurisdicción social (rellenar: qué actuación)",
+  "nature": "procesal",
+  "provisions_to_verify": [
+    "LRJS, arts. 43 y 45 — días hábiles y presentación de escritos",
+    "La norma que fija este plazo (p. ej. un plazo de caducidad del Estatuto de los Trabajadores o de la LRJS)",
+    "Si el plazo es de caducidad sustantiva, qué días se excluyen según esa norma",
+    "Festivos de la sede del órgano judicial"
+  ],
+  "params": {
+    "unit": {"value": null, "src": "A-???", "quote": ""},
+    "amount": {"value": null, "src": "A-???", "quote": ""},
+    "start": {"value": null, "src": "A-???", "quote": ""},
+    "non_business_weekdays": {"value": null, "src": "A-???", "quote": ""},
+    "holiday_scopes": {"value": null, "src": "A-???", "quote": ""},
+    "combine": {"value": null, "src": "A-???", "quote": ""},
+    "excluded_periods": {"value": null, "src": "A-???", "quote": ""},
+    "end_if_non_business": {"value": null, "src": "A-???", "quote": ""},
+    "grace": {"value": null, "src": "A-???", "quote": ""}
+  },
+  "variants": []
+}

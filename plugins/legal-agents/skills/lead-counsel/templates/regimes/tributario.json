@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "tributario",
+  "title": "Plazo tributario (rellenar: qué actuación)",
+  "nature": "administrativo",
+  "provisions_to_verify": [
+    "Ley General Tributaria: el artículo que fija este plazo y las reglas de cómputo aplicables",
+    "Ley 39/2015, art. 30, como supletoria si la LGT no regula el cómputo",
+    "Normativa autonómica o foral si el tributo es cedido o el cliente está en territorio foral",
+    "Calendario de días inhábiles del año"
+  ],
+  "params": {
+    "unit": {"value": null, "src": "A-???", "quote": ""},
+    "amount": {"value": null, "src": "A-???", "quote": ""},
+    "start": {"value": null, "src": "A-???", "quote": ""},
+    "trigger_effective": {"value": null, "src": "A-???", "quote": ""},
+    "non_business_weekdays": {"value": null, "src": "A-???", "quote": ""},
+    "holiday_scopes": {"value": null, "src": "A-???", "quote": ""},
+    "combine": {"value": null, "src": "A-???", "quote": ""},
+    "month_anchor": {"value": null, "src": "A-???", "quote": ""},
+    "missing_day": {"value": null, "src": "A-???", "quote": ""},
+    "end_if_non_business": {"value": null, "src": "A-???", "quote": ""}
+  },
+  "variants": []
+}

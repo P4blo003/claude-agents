@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "actuacion-breve",
+  "action": "Qué hay que hacer antes del vencimiento (rellenar)",
+  "regime": "id-del-regimen",
+  "trigger": "H-???",
+  "calendars": ["AAAA-lugar"],
+  "places": {
+    "seat": {"regional": "es-xx", "local": "municipio-de-la-sede"},
+    "residence": {"regional": "es-xx", "local": "municipio-del-cliente"}
+  },
+  "filing_channel": "administrative_registry",
+  "timezone": "Europe/Madrid",
+  "events": [],
+  "target_margin_business_days": 3
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "contencioso-administrativo",
+  "title": "Plazo contencioso-administrativo (rellenar: qué actuación)",
+  "nature": "procesal",
+  "provisions_to_verify": [
+    "LJCA, art. 128 y los artículos que fijan este plazo (p. ej. interposición del recurso)",
+    "LEC y LOPJ como supletorias en lo no previsto",
+    "Festivos de la sede del órgano judicial"
+  ],
+  "params": {
+    "unit": {"value": null, "src": "A-???", "quote": ""},
+    "amount": {"value": null, "src": "A-???", "quote": ""},
+    "start": {"value": null, "src": "A-???", "quote": ""},
+    "non_business_weekdays": {"value": null, "src": "A-???", "quote": ""},
+    "holiday_scopes": {"value": null, "src": "A-???", "quote": ""},
+    "combine": {"value": null, "src": "A-???", "quote": ""},
+    "excluded_periods": {"value": null, "src": "A-???", "quote": ""},
+    "effect_on_months": {"value": null, "src": "A-???", "quote": ""},
+    "month_anchor": {"value": null, "src": "A-???", "quote": ""},
+    "missing_day": {"value": null, "src": "A-???", "quote": ""},
+    "end_if_non_business": {"value": null, "src": "A-???", "quote": ""},
+    "grace": {"value": null, "src": "A-???", "quote": ""}
+  },
+  "variants": []
+}

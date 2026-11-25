@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "administrativo",
+  "title": "Plazo administrativo (rellenar: qué actuación)",
+  "nature": "administrativo",
+  "provisions_to_verify": [
+    "Ley 39/2015, art. 30 — cómputo de plazos",
+    "Ley 39/2015, art. 31 — cómputo en registros electrónicos",
+    "Ley 39/2015, art. 43 — notificación electrónica no accedida",
+    "La norma que fija este plazo concreto",
+    "Calendario de días inhábiles del año (AGE o comunidad autónoma) y festivos locales"
+  ],
+  "params": {
+    "unit": {"value": null, "src": "A-???", "quote": ""},
+    "amount": {"value": null, "src": "A-???", "quote": ""},
+    "start": {"value": null, "src": "A-???", "quote": ""},
+    "trigger_effective": {"value": null, "src": "A-???", "quote": ""},
+    "non_business_weekdays": {"value": null, "src": "A-???", "quote": ""},
+    "holiday_scopes": {"value": null, "src": "A-???", "quote": ""},
+    "combine": {"value": null, "src": "A-???", "quote": ""},
+    "month_anchor": {"value": null, "src": "A-???", "quote": ""},
+    "missing_day": {"value": null, "src": "A-???", "quote": ""},
+    "end_if_non_business": {"value": null, "src": "A-???", "quote": ""},
+    "end_time": {"value": null, "src": "A-???", "quote": ""}
+  },
+  "variants": []
+}

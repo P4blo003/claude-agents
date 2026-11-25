@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "title": "{{title}}",
+  "status": "abierto",
+  "area": "",
+  "ccaa": "",
+  "vecindad_civil": "",
+  "language": "es",
+  "timezone": "Europe/Madrid",
+  "confidential_terms": [],
+  "searchable_terms": []
+}

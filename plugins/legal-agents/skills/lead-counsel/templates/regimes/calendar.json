@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "AAAA-lugar",
+  "title": "Festivos AAAA aplicables en <lugar> (rellenar)",
+  "src": "A-???",
+  "covers": [
+    {"scope": "national", "year": 2026},
+    {"scope": "regional:es-xx", "year": 2026},
+    {"scope": "local:municipio", "year": 2026}
+  ],
+  "holidays": [
+    {"date": "AAAA-MM-DD", "scope": "national", "name": "", "src": "A-???", "quote": ""}
+  ]
+}

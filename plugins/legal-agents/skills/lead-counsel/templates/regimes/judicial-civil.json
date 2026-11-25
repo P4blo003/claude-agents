@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "judicial-civil",
+  "title": "Plazo procesal civil (rellenar: qué actuación)",
+  "nature": "procesal",
+  "provisions_to_verify": [
+    "LEC, arts. 130–136 — días y horas hábiles, cómputo, presentación de escritos",
+    "LEC, art. 151 — actos de comunicación por medios telemáticos",
+    "LOPJ, arts. 182–185 — días inhábiles y periodos inhábiles (comprobar las reformas de la LO 1/2025)",
+    "La norma que fija este plazo concreto",
+    "Festivos nacionales, autonómicos y locales de la sede del órgano judicial"
+  ],
+  "params": {
+    "unit": {"value": null, "src": "A-???", "quote": ""},
+    "amount": {"value": null, "src": "A-???", "quote": ""},
+    "start": {"value": null, "src": "A-???", "quote": ""},
+    "trigger_effective": {"value": null, "src": "A-???", "quote": ""},
+    "non_business_weekdays": {"value": null, "src": "A-???", "quote": ""},
+    "holiday_scopes": {"value": null, "src": "A-???", "quote": ""},
+    "combine": {"value": null, "src": "A-???", "quote": ""},
+    "excluded_periods": {"value": null, "src": "A-???", "quote": ""},
+    "effect_on_months": {"value": null, "src": "A-???", "quote": ""},
+    "month_anchor": {"value": null, "src": "A-???", "quote": ""},
+    "missing_day": {"value": null, "src": "A-???", "quote": ""},
+    "end_if_non_business": {"value": null, "src": "A-???", "quote": ""},
+    "grace": {"value": null, "src": "A-???", "quote": ""}
+  },
+  "variants": []
+}
