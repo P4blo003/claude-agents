@@ -1,0 +1,8 @@
+
+{ "head": { "link": [], "vars": ["p", "o"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "p": { "type": "uri", "value": "http://publications.europa.eu/ontology/cdm#resource_legal_date_end-of-validity" }	, "o": { "type": "literal", "datatype": "http://www.w3.org/2001/XMLSchema#date", "value": "9999-12-31" }},
+    { "p": { "type": "uri", "value": "http://publications.europa.eu/ontology/cdm#resource_legal_date_entry-into-force" }	, "o": { "type": "literal", "datatype": "http://www.w3.org/2001/XMLSchema#date", "value": "2016-05-24" }},
+    { "p": { "type": "uri", "value": "http://publications.europa.eu/ontology/cdm#resource_legal_date_entry-into-force" }	, "o": { "type": "literal", "datatype": "http://www.w3.org/2001/XMLSchema#date", "value": "2018-05-25" }},
+    { "p": { "type": "uri", "value": "http://publications.europa.eu/ontology/cdm#resource_legal_in-force" }	, "o": { "type": "literal", "datatype": "http://www.w3.org/2001/XMLSchema#boolean", "value": "1" }},
+    { "p": { "type": "uri", "value": "http://publications.europa.eu/ontology/cdm#work_date_document" }	, "o": { "type": "literal", "datatype": "http://www.w3.org/2001/XMLSchema#date", "value": "2016-04-27" }} ] } }

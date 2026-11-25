@@ -1,0 +1,84 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": [
+  {
+   "bloque": [
+    {
+     "id": "preambulo",
+     "titulo": "",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/preambulo"
+    },
+    {
+     "id": "tpreliminar",
+     "titulo": "TÍTULO PRELIMINAR",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/tpreliminar"
+    },
+    {
+     "id": "a1",
+     "titulo": "Artículo 1",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/a1"
+    },
+    {
+     "id": "a2",
+     "titulo": "Artículo 2",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/a2"
+    },
+    {
+     "id": "ti",
+     "titulo": "TÍTULO I",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/ti"
+    },
+    {
+     "id": "ci",
+     "titulo": "CAPÍTULO I",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/ci"
+    },
+    {
+     "id": "a3",
+     "titulo": "Artículo 3",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/a3"
+    },
+    {
+     "id": "a4",
+     "titulo": "Artículo 4",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/a4"
+    },
+    {
+     "id": "a5",
+     "titulo": "Artículo 5",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/a5"
+    },
+    {
+     "id": "a6",
+     "titulo": "Artículo 6",
+     "fecha_actualizacion": "20180622",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/a6"
+    },
+    {
+     "id": "a7",
+     "titulo": "Artículo 7",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/a7"
+    },
+    {
+     "id": "a8",
+     "titulo": "Artículo 8",
+     "fecha_actualizacion": "20151002",
+     "url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-10565/texto/bloque/a8"
+    }
+   ]
+  }
+ ]
+}

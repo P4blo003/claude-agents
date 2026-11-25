@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento fecha_actualizacion="20261124122601">
+  <metadatos>
+    <identificador>BOE-A-2026-24607</identificador>
+    <origen_legislativo codigo="1">Estatal</origen_legislativo>
+    <departamento codigo="1410">Tribunal Constitucional</departamento>
+    <rango codigo="63">Providencia</rango>
+    <fecha_disposicion>20261117</fecha_disposicion>
+    <numero_oficial>5770/2026</numero_oficial>
+    <titulo>Cuestión de inconstitucionalidad n.º 5770-2026, en relación con el apartado 6 de la disposición adicional trigésima de la Ley del Parlamento de Cataluña 12/2009, de 10 de julio, de educación, en la redacción dada por el artículo 172.3 de la Ley del Parlamento de Cataluña 5/2020, de 29 de abril, en el inciso «prorrateada en un plazo de diez años», por posible vulneración de los artículos 24.1, 117.3 y 149.1.6 CE.</titulo>
+    <diario codigo="BOE">Boletín Oficial del Estado</diario>
+    <fecha_publicacion>20261124</fecha_publicacion>
+    <diario_numero>292</diario_numero>
+    <seccion>1</seccion>
+    <subseccion/>
+    <pagina_inicial>159365</pagina_inicial>
+    <pagina_final>159365</pagina_final>
+    <suplemento_pagina_inicial/>
+    <suplemento_pagina_final/>
+    <url_pdf>https://www.boe.es/boe/dias/2026/11/24/pdfs/BOE-A-2026-24607.pdf</url_pdf>
+    <url_epub>
+      <url_epub>https://www.boe.es/diario_boe/epub.php?id=BOE-A-2026-24607</url_epub>
+    </url_epub>
+    <url_pdf_catalan/>
+    <url_pdf_euskera/>
+    <url_pdf_gallego/>
+    <url_pdf_valenciano/>
+    <estatus_legislativo>L</estatus_legislativo>
+    <fecha_vigencia/>
+    <estatus_derogacion>N</estatus_derogacion>
+    <fecha_derogacion/>
+    <judicialmente_anulada>N</judicialmente_anulada>
+    <fecha_anulacion/>
+    <vigencia_agotada>N</vigencia_agotada>
+    <estado_consolidacion codigo="0"/>
+    <letra_imagen>A</letra_imagen>
+    <suplemento_letra_imagen/>
+  </metadatos>
+  <analisis>
+    <materias>
+      <materia codigo="665" orden="1">Cataluña</materia>
+      <materia codigo="2253" orden="1">Cuestiones de inconstitucionalidad</materia>
+      <materia codigo="3114" orden="1">Educación</materia>
+      <materia codigo="3971" orden="1">Guarderías infantiles</materia>
+      <materia codigo="7878" orden="1">Haciendas de las Comunidades Autónomas</materia>
+      <materia codigo="5343" orden="1">Pagos</materia>
+    </materias>
+    <notas/>
+    <referencias>
+      <anteriores>
+        <anterior referencia="BOE-A-2009-13038" orden="4040">
+          <palabra codigo="530">Cuestión promovida por supuesta inconstitucionalidad</palabra>
+          <texto>de la disposición adicional 30.6 de la Ley 12/2009, de 10 de julio, en la redacción dada por el artículo
+172.3 de la Ley del Parlamento de Cataluña 5/2020, de 29 de abril</texto>
+        </anterior>
+        <anterior referencia="BOE-A-2020-5569" orden="4041">
+          <palabra codigo="530">Cuestión promovida por supuesta inconstitucionalidad</palabra>
+          <texto>,</texto>
+        </anterior>
+      </anteriores>
+      <posteriores/>
+    </referencias>
+    <alertas>
+      <alerta codigo="111" orden="1">Derecho Constitucional</alerta>
+      <alerta codigo="114" orden="1">Educación y enseñanza</alerta>
+      <alerta codigo="127" orden="1">Sistema financiero</alerta>
+    </alertas>
+  </analisis>
+  <texto>
+    <p class="parrafo">El Pleno del Tribunal Constitucional, por providencia de 17 de noviembre de 2026, ha acordado admitir a trámite la cuestión de inconstitucionalidad núm. 5770-2026 planteada por la Sección 3.ª de la Sala de lo Contencioso-Administrativo del Tribunal Supremo, en el recurso de casación núm. 7259-2023, en relación con el apartado 6 de la disposición adicional trigésima de la Ley del Parlamento de Cataluña 12/2009, de 10 de julio, de educación, en la redacción dada por el artículo 172.3 de la Ley del Parlamento de Cataluña 5/2020, de 29 de abril, en el inciso «prorrateada en un plazo de diez años», por posible vulneración de los artículos 24.1, 117.3 y 149.1.6 CE., y, de conformidad con lo dispuesto en el artículo 10.1.c) LOTC, reservar para sí el conocimiento de la presente cuestión.</p>
+    <p class="parrafo">De conformidad con lo establecido en el artículo 37.2 LOTC, quienes sean parte en el recurso de casación núm. 7259-2023, podrán personarse ante este Tribunal dentro de los quince días siguientes a la publicación del presente edicto en el «Boletín Oficial del Estado».</p>
+    <p class="parrafo_2">Madrid, 17 de noviembre de 2026.–El Secretario de Justicia del Pleno del Tribunal Constitucional, Alfonso Pérez Camino.</p>
+  </texto>
+</documento>

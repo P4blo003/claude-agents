@@ -1,0 +1,40 @@
+{
+    "status": {
+        "code": "200",
+        "text": "ok"
+    },
+    "data": [
+        {
+            "fecha_actualizacion": "20261125T083940Z",
+            "identificador": "BOE-A-2015-11430",
+            "ambito": {
+                "codigo": "1",
+                "texto": "Estatal"
+            },
+            "departamento": {
+                "codigo": "9218",
+                "texto": "Ministerio de Empleo y Seguridad Social"
+            },
+            "rango": {
+                "codigo": "1310",
+                "texto": "Real Decreto Legislativo"
+            },
+            "fecha_disposicion": "20151023",
+            "numero_oficial": "2\/2015",
+            "titulo": "Real Decreto Legislativo 2\/2015, de 23 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto de los Trabajadores.",
+            "diario": "Bolet\u00edn Oficial del Estado",
+            "fecha_publicacion": "20151024",
+            "diario_numero": "255",
+            "fecha_vigencia": "20151113",
+            "estatus_derogacion": "N",
+            "estatus_anulacion": "N",
+            "vigencia_agotada": "N",
+            "estado_consolidacion": {
+                "codigo": "4",
+                "texto": "Desactualizado"
+            },
+            "url_eli": "https:\/\/www.boe.es\/eli\/es\/rdlg\/2015\/10\/23\/2",
+            "url_html_consolidada": "https:\/\/www.boe.es\/buscar\/act.php?id=BOE-A-2015-11430"
+        }
+    ]
+}
