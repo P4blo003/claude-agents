@@ -1,0 +1,25 @@
+#!/bin/sh
+# legal-sources: search, read, register and verify official legal sources.
+#
+# Thin wrapper around lib/run.py (see lib/legal_agents/cli/sources.py).
+# Usage: legal-sources <subcommand> [args...]   (legal-sources --help)
+
+
+# ==============================
+# CONSTANTS
+# ==============================
+
+here=$(dirname -- "$0")
+
+
+
+
+# ==============================
+# MAIN
+# ==============================
+
+if ! command -v python3 >/dev/null 2>&1; then
+    echo "legal-sources: python3 >= 3.9 is required." >&2
+    exit 127
+fi
+exec python3 -I "$here/../lib/run.py" sources "$@"

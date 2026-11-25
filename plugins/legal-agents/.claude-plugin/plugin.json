@@ -1,0 +1,17 @@
+{
+    "name": "legal-agents",
+    "version": "1.0.0",
+    "description": "Full legal advisory team for Spanish law (state, regional and EU), working from verified official sources.",
+    "author":
+    {
+        "name": "Pablo González García",
+        "url": "https://elystra.dev"
+    },
+    "repository": "https://github.com/P4blo003/claude-agents",
+    "license": "MIT",
+    "keywords":
+    [
+        "agents", "legal", "spanish-law", "legal-research",
+        "contract-review", "deadlines", "boe", "eur-lex"
+    ]
+}

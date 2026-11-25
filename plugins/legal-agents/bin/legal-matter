@@ -1,0 +1,25 @@
+#!/bin/sh
+# legal-matter: set up the legal/ workspace and manage matters.
+#
+# Thin wrapper around lib/run.py (see lib/legal_agents/cli/matter.py).
+# Usage: legal-matter <subcommand> [args...]   (legal-matter --help)
+
+
+# ==============================
+# CONSTANTS
+# ==============================
+
+here=$(dirname -- "$0")
+
+
+
+
+# ==============================
+# MAIN
+# ==============================
+
+if ! command -v python3 >/dev/null 2>&1; then
+    echo "legal-matter: python3 >= 3.9 is required." >&2
+    exit 127
+fi
+exec python3 -I "$here/../lib/run.py" matter "$@"
