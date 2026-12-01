@@ -1,0 +1,348 @@
+{
+  "format": 1,
+  "tool_version": "1.0.0",
+  "asset_id": "AST-001",
+  "collected_at": "2026-12-01T10:00:00+00:00",
+  "blender_version": "4.2.3 LTS",
+  "file": {
+    "path": "",
+    "name": "",
+    "dirty": false
+  },
+  "scene": {
+    "unit_system": "METRIC",
+    "scale_length": 1.0,
+    "fps": 30.0,
+    "frame_start": 1,
+    "frame_end": 250
+  },
+  "export_collection": "EXPORT",
+  "export_collection_found": true,
+  "objects": [
+    {
+      "name": "SM_Sword_LOD0",
+      "type": "MESH",
+      "exportable_type": true,
+      "parent": null,
+      "parent_type": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_angle_deg": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "mesh": {
+        "verts": 1202,
+        "edges": 3600,
+        "faces": 1200,
+        "tris": 2400,
+        "quads": 1200,
+        "ngons": 0,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "loose_edges": 0,
+        "loose_verts": 0,
+        "duplicate_verts": 0,
+        "degenerate_faces": 0,
+        "interior_faces": 0,
+        "inconsistent_normals_edges": 0,
+        "surface_area_m2": 0.25,
+        "bounds_min": [
+          -0.05,
+          -0.02,
+          0.0
+        ],
+        "bounds_max": [
+          0.05,
+          0.02,
+          1.1
+        ],
+        "custom_normals": true,
+        "uv_layers": [
+          {
+            "name": "UVMap",
+            "index": 0,
+            "islands": 14,
+            "covered": 0.71,
+            "overlap": 0.0,
+            "out_of_bounds_faces": 0,
+            "texel_ratio": 0.5,
+            "texel_variation": 0.12
+          }
+        ],
+        "material_slots": [
+          "M_Sword"
+        ],
+        "materials": [
+          "M_Sword"
+        ],
+        "empty_slots": 0,
+        "unused_slots": 0,
+        "shape_keys": [],
+        "skin": null
+      }
+    },
+    {
+      "name": "SM_Sword_LOD1",
+      "type": "MESH",
+      "exportable_type": true,
+      "parent": null,
+      "parent_type": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_angle_deg": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "mesh": {
+        "verts": 577,
+        "edges": 1725,
+        "faces": 575,
+        "tris": 1150,
+        "quads": 575,
+        "ngons": 0,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "loose_edges": 0,
+        "loose_verts": 0,
+        "duplicate_verts": 0,
+        "degenerate_faces": 0,
+        "interior_faces": 0,
+        "inconsistent_normals_edges": 0,
+        "surface_area_m2": 0.25,
+        "bounds_min": [
+          -0.05,
+          -0.02,
+          0.0
+        ],
+        "bounds_max": [
+          0.05,
+          0.02,
+          1.1
+        ],
+        "custom_normals": true,
+        "uv_layers": [
+          {
+            "name": "UVMap",
+            "index": 0,
+            "islands": 14,
+            "covered": 0.71,
+            "overlap": 0.0,
+            "out_of_bounds_faces": 0,
+            "texel_ratio": 0.5,
+            "texel_variation": 0.12
+          }
+        ],
+        "material_slots": [
+          "M_Sword"
+        ],
+        "materials": [
+          "M_Sword"
+        ],
+        "empty_slots": 0,
+        "unused_slots": 0,
+        "shape_keys": [],
+        "skin": null
+      }
+    },
+    {
+      "name": "SM_Sword_LOD2",
+      "type": "MESH",
+      "exportable_type": true,
+      "parent": null,
+      "parent_type": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_angle_deg": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "mesh": {
+        "verts": 282,
+        "edges": 840,
+        "faces": 280,
+        "tris": 560,
+        "quads": 280,
+        "ngons": 0,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "loose_edges": 0,
+        "loose_verts": 0,
+        "duplicate_verts": 0,
+        "degenerate_faces": 0,
+        "interior_faces": 0,
+        "inconsistent_normals_edges": 0,
+        "surface_area_m2": 0.25,
+        "bounds_min": [
+          -0.05,
+          -0.02,
+          0.0
+        ],
+        "bounds_max": [
+          0.05,
+          0.02,
+          1.1
+        ],
+        "custom_normals": true,
+        "uv_layers": [
+          {
+            "name": "UVMap",
+            "index": 0,
+            "islands": 14,
+            "covered": 0.71,
+            "overlap": 0.0,
+            "out_of_bounds_faces": 0,
+            "texel_ratio": 0.5,
+            "texel_variation": 0.12
+          }
+        ],
+        "material_slots": [
+          "M_Sword"
+        ],
+        "materials": [
+          "M_Sword"
+        ],
+        "empty_slots": 0,
+        "unused_slots": 0,
+        "shape_keys": [],
+        "skin": null
+      }
+    },
+    {
+      "name": "SM_Sword_Collider",
+      "type": "MESH",
+      "exportable_type": true,
+      "parent": null,
+      "parent_type": null,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_angle_deg": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": [],
+      "mesh": {
+        "verts": 8,
+        "edges": 18,
+        "faces": 6,
+        "tris": 12,
+        "quads": 6,
+        "ngons": 0,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "loose_edges": 0,
+        "loose_verts": 0,
+        "duplicate_verts": 0,
+        "degenerate_faces": 0,
+        "interior_faces": 0,
+        "inconsistent_normals_edges": 0,
+        "surface_area_m2": 0.25,
+        "bounds_min": [
+          -0.05,
+          -0.02,
+          0.0
+        ],
+        "bounds_max": [
+          0.05,
+          0.02,
+          1.1
+        ],
+        "custom_normals": true,
+        "uv_layers": [],
+        "material_slots": [],
+        "materials": [],
+        "empty_slots": 0,
+        "unused_slots": 0,
+        "shape_keys": [],
+        "skin": null
+      }
+    },
+    {
+      "name": "SOCKET_Grip",
+      "type": "EMPTY",
+      "exportable_type": true,
+      "parent": "SM_Sword_LOD0",
+      "parent_type": "OBJECT",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_angle_deg": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "modifiers": []
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_Sword",
+      "users": 3,
+      "images": [
+        {
+          "name": "T_Sword_BaseMap.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "sRGB",
+          "filepath": "//../textures/T_Sword_BaseMap.png",
+          "packed": false,
+          "saved": true,
+          "source": "FILE"
+        },
+        {
+          "name": "T_Sword_Normal.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "Non-Color",
+          "filepath": "//../textures/T_Sword_Normal.png",
+          "packed": false,
+          "saved": true,
+          "source": "FILE"
+        },
+        {
+          "name": "T_Sword_MetallicSmoothness.png",
+          "size": [
+            1024,
+            1024
+          ],
+          "colorspace": "Non-Color",
+          "filepath": "//../textures/T_Sword_MetallicSmoothness.png",
+          "packed": false,
+          "saved": true,
+          "source": "FILE"
+        }
+      ]
+    }
+  ],
+  "actions": []
+}
