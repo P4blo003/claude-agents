@@ -17,6 +17,11 @@
             "name": "legal-agents",
             "source": "./plugins/legal-agents",
             "description": "Legal advisory team for Spanish law (state, regional and EU)."
+        },
+        {
+            "name": "3d-agents",
+            "source": "./plugins/3d-agents",
+            "description": "3D art team for Unity (URP) games built in Blender through blender-mcp."
         }
     ]
 }

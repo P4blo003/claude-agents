@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Claude Agents" width="100%">
 </p>
 
-A Claude Code plugin marketplace bundling specialized subagents for coding, research and legal advice. Install only what each project needs.
+A Claude Code plugin marketplace bundling specialized subagents for coding, research, legal advice and 3D game art. Install only what each project needs.
 
 ---
 
@@ -12,6 +12,7 @@ A Claude Code plugin marketplace bundling specialized subagents for coding, rese
 /plugin marketplace add P4blo003/claude-agents
 /plugin install research-agents@p4blo003-claude-agents
 /plugin install legal-agents@p4blo003-claude-agents
+/plugin install 3d-agents@p4blo003-claude-agents
 ```
 
 ## Plugins
@@ -20,6 +21,7 @@ A Claude Code plugin marketplace bundling specialized subagents for coding, rese
 |---|---|---|
 | `research-agents` | Available | A coordinator skill and seven research subagents |
 | `legal-agents` | Available | A legal advisory team for Spanish law: two skills, six subagents, safety hooks and command-line tools |
+| `3d-agents` | Available | A 3D art team for Unity (URP) games in Blender: two skills, nine subagents, a measured audit, safety hooks and command-line tools |
 | `dev-agents` | In progress — not yet listed in the marketplace | A software development team |
 
 ## research-agents
@@ -137,3 +139,86 @@ LEGAL_AGENTS_LIVE=1 python3 -I -m unittest discover -s plugins/legal-agents/test
 ```
 
 The first command runs offline against recorded official responses; the second checks the live sources.
+
+## 3d-agents
+
+A 3D art team for a Unity (URP) game, working in Blender through [blender-mcp](https://github.com/ahujasid/blender-mcp): architecture and environments, characters and creatures, weapons and props, from scratch or from an existing model, through modelling, optimization, UVs and textures, rigging, animation and export. You are the game's director: agents propose, only you approve.
+
+Start or resume the art pipeline, import an existing model, or review an asset:
+
+```
+/3d-agents:art-director [petición]
+/3d-agents:art-director import <fichero>
+/3d-agents:art-director review <AST-NNN>
+```
+
+Re-audit assets against the current pipeline (it can be run periodically with `/loop` or `/schedule`):
+
+```
+/3d-agents:asset-audit [AST-NNN | all]
+```
+
+The session becomes the art director. It sets up an `art/` workspace (pipeline, art bible, decision log, one folder per asset with its brief, versioned work files, textures, exports, audits and reviews), delegates the work to the subagents and stops at every gate. Agents and work documents are written in Spanish.
+
+| Agent | Role | Model |
+|---|---|---|
+| `environment-artist` | Architecture and environments: grid-snapped modular kits, trim sheets, lightmap UV2, simplified colliders, no hidden faces | opus |
+| `character-artist` | Characters and creatures with loops only where they deform; clothing, hair cards, faces | opus |
+| `prop-artist` | Weapons, armour and props: low-poly hard-surface with one-segment bevels and weighted normals; pivots and sockets | sonnet |
+| `topology-engineer` | Existing and dense models: diagnosis, cleanup, retopology, controlled decimation, LOD chains | opus |
+| `surfacing-artist` | UVs, uniform texel density, bakes, channel-packed URP Lit textures, atlases and trim sheets | sonnet |
+| `rigger` | Deform skeleton with Unity Humanoid bone names, separate control rig, weights within the influence limit, sockets, blendshapes | opus |
+| `animator` | Clips as separate actions, clean loops, in-place or root motion, animation event lists | opus |
+| `technical-artist` | Audited FBX export, delivery to Unity, the Unity editor importer, performance advice | sonnet |
+| `art-reviewer` | Independent, read-only review before every gate, with its own headless audit | opus |
+
+Gates: **G1** pipeline and art bible → per asset **A1** brief → **A2** blockout → **A3** mesh → **A4** surfacing → **A5** rig → **A6** animation → **A7** export. Static assets skip A5–A6; imported models join after a diagnosis (keep, optimize, retopologize or rebuild).
+
+### Measured, not claimed
+
+Quality and performance are checked by an audit, not by the agents' word:
+
+- **`art/pipeline.json`** is the technical contract, approved at G1 from a preset (`stylized-pc`, `realistic-pc-console`, `mobile`): triangle budget and LOD ratios per asset class (hero, NPC, creature, weapon, small and large prop, architecture module, large environment, foliage), materials, texture size, texel density, lightmap UVs, bone and influence limits, frame rate and naming.
+- **The collector** runs inside Blender (live through blender-mcp, or headless on the saved file) and measures what will be exported: triangles per LOD, n-gons, non-manifold, loose, duplicate, degenerate and interior geometry, flipped normals, transforms, UV islands, overlap, bounds and texel density, materials and textures (size, power of two, colour space, saved), armature hierarchy, Humanoid bones, weights (influences, normalization, unweighted vertices) and clips (frame rate, names, loops).
+- **The audit** judges those figures against the pipeline at the asset's stage. Errors block the gate and the export; warnings need a recorded reason.
+- **The export** (`art-export`) uses fixed FBX settings for Unity (−Z forward, Y up, scale 1, deform bones only, no leaf bones, tangents, no embedded textures), audits first and refuses to export with errors. `art-export install-unity` adds an editor importer to the Unity project that sets scale and axis conversion, LODGroups, colliders, Humanoid avatars, loop flags, URP Lit materials and texture import settings for the delivered assets.
+
+### Safety hooks
+
+The plugin's hooks act in any project that has `art/workspace.json`, and always for the 3d-agents subagents.
+
+| Hook | What it does |
+|---|---|
+| Blender code | Scans every `execute_blender_code` call before it runs: no network, processes or file deletion; no factory reset, preferences or add-ons; `.blend` files only saved as new versions in the asset's `work/`; writes only to `work/` and `textures/` (exports only through `art-export`); no paths outside the project; opening a file needs a check for unsaved work |
+| Third-party content | Importing, downloading or generating assets (Poly Haven, Sketchfab, AI generation) asks you every time; subagents are denied |
+| Write scopes | Each agent writes only in its folders; imported originals, audits, exports and generated files cannot be edited; subagents may only run their allowed commands; only the reviewer is read-only in Blender |
+| Session start | Lists assets with failing or stale audits, altered originals and a pipeline not yet approved |
+
+The pre-tool hook fails closed: if it breaks, the tool call is blocked. The code scan is a safety net against mistakes, not a sandbox.
+
+### Requirements
+
+- The Claude Code CLI or IDE extension (the plugin ships command-line tools in `bin/`).
+- Blender (tested with 5.2 LTS) with the blender-mcp add-on connected, and `uv` for the MCP server (`uvx mcp-for-blender`). If you already configured a `blender` MCP server yourself, remove it: the plugin brings its own, and only one client should drive the add-on.
+- `python3` 3.9 or newer (the macOS system Python works). Standard library only.
+- Headless audits and exports find Blender on the PATH, at its usual install path, or through `blender_bin` in `art/workspace.json` or `$BLENDER_BIN`.
+- Unity 2020.1 or newer with the Universal Render Pipeline.
+
+To avoid a permission prompt for every tool call, you can allow the plugin's commands in `.claude/settings.json`:
+
+```json
+{
+  "permissions": {
+    "allow": ["Bash(art-asset:*)", "Bash(art-audit:*)", "Bash(art-export:*)"]
+  }
+}
+```
+
+### Tests
+
+```
+python3 -I -m unittest discover -s plugins/3d-agents/tests -t plugins/3d-agents/tests
+THREED_AGENTS_LIVE=1 python3 -I -m unittest discover -s plugins/3d-agents/tests -t plugins/3d-agents/tests -p 'test_live.py'
+```
+
+The first command runs offline; the second builds scenes in a headless Blender, audits them, exports one and re-imports the FBX.
