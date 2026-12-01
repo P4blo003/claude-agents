@@ -1,0 +1,25 @@
+#!/bin/sh
+# art-audit: measure an asset in Blender and judge it against art/pipeline.json.
+#
+# Thin wrapper around lib/run.py (see lib/threed_agents/cli/audit.py).
+# Usage: art-audit <subcommand> [args...]   (art-audit --help)
+
+
+# ==============================
+# CONSTANTS
+# ==============================
+
+here=$(dirname -- "$0")
+
+
+
+
+# ==============================
+# MAIN
+# ==============================
+
+if ! command -v python3 >/dev/null 2>&1; then
+    echo "art-audit: python3 >= 3.9 is required." >&2
+    exit 127
+fi
+exec python3 -I "$here/../lib/run.py" audit "$@"

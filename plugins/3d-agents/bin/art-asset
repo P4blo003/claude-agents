@@ -1,0 +1,25 @@
+#!/bin/sh
+# art-asset: set up the art/ workspace and manage assets.
+#
+# Thin wrapper around lib/run.py (see lib/threed_agents/cli/asset.py).
+# Usage: art-asset <subcommand> [args...]   (art-asset --help)
+
+
+# ==============================
+# CONSTANTS
+# ==============================
+
+here=$(dirname -- "$0")
+
+
+
+
+# ==============================
+# MAIN
+# ==============================
+
+if ! command -v python3 >/dev/null 2>&1; then
+    echo "art-asset: python3 >= 3.9 is required." >&2
+    exit 127
+fi
+exec python3 -I "$here/../lib/run.py" asset "$@"

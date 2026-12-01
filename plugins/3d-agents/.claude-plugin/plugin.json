@@ -1,0 +1,17 @@
+{
+    "name": "3d-agents",
+    "version": "1.0.0",
+    "description": "Full 3D art team for Unity (URP) games built in Blender through blender-mcp: environments, characters, weapons and props, topology and optimization, surfacing, rigging, animation, export and independent review, with measured polygon, UV, texture and rig budgets.",
+    "author":
+    {
+        "name": "Pablo González García",
+        "url": "https://elystra.dev"
+    },
+    "repository": "https://github.com/P4blo003/claude-agents",
+    "license": "MIT",
+    "keywords":
+    [
+        "agents", "blender", "3d", "unity", "urp", "game-art",
+        "rigging", "animation", "retopology", "optimization", "rpg"
+    ]
+}
