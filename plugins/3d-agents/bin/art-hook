@@ -1,0 +1,59 @@
+#!/bin/sh
+# art-hook: dispatcher of the 3d-agents Claude Code hooks.
+#
+# Usage: art-hook <pre-tool-use|session-start>   (hook JSON on stdin)
+#
+# Fail modes: PreToolUse fails closed (any failure denies the tool call);
+# SessionStart fails open. The Python side never returns "allow".
+
+
+# ==============================
+# CONSTANTS
+# ==============================
+
+event="$1"
+here=$(dirname -- "$0")
+input=$(cat)
+
+
+
+
+# ==============================
+# FUNCTIONS
+# ==============================
+
+# Print a PreToolUse "deny" decision with the given reason.
+deny() {
+    printf '%s\n' "{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"3d-agents: $1\"}}"
+}
+
+
+
+
+# ==============================
+# MAIN
+# ==============================
+
+# Cheap pre-filter: nothing to do outside an art workspace unless a
+# 3d-agents subagent is involved (avoids starting Python on every tool call).
+if [ ! -f "${CLAUDE_PROJECT_DIR:-.}/art/workspace.json" ]; then
+    case "$input" in
+        *3d-agents:*) ;;
+        *) exit 0 ;;
+    esac
+fi
+
+if ! command -v python3 >/dev/null 2>&1; then
+    [ "$event" = "pre-tool-use" ] && deny "python3 >= 3.9 is required by the safety hooks."
+    exit 0
+fi
+
+# The output is captured, so a crash never mixes a partial answer with the deny below.
+output=$(printf '%s' "$input" | python3 -I "$here/../lib/run.py" hook "$event")
+status=$?
+if [ "$status" -ne 0 ]; then
+    [ "$event" = "pre-tool-use" ] && deny "the safety hook failed (exit $status), so the tool call is blocked."
+    exit 0
+fi
+[ -n "$output" ] && printf '%s\n' "$output"
+exit 0

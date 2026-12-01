@@ -1,0 +1,29 @@
+{
+  "description": "3d-agents safety hooks: Blender code scan, third-party assets need the user, write scopes and command allowlists, asset status at session start. Active in projects with art/workspace.json, and always for 3d-agents subagents.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Write|Edit|MultiEdit|NotebookEdit|Bash|mcp__.*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/bin/art-hook\" pre-tool-use",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/bin/art-hook\" session-start",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
